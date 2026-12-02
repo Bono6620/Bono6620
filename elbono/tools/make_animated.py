@@ -61,7 +61,7 @@ def chunks(words, n=4):
     for w in words:
         cur.append(w)
         end_sentence = w["text"].rstrip().endswith((".", "؟", "?", "!", "،", ":"))
-        if len(cur) >= n or end_sentence:
+        if len(cur) >= n or (end_sentence and len(cur) >= 2):
             out.append(cur); cur = []
     if cur:
         out.append(cur)

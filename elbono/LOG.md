@@ -8,3 +8,4 @@
 - Owner wants animated cartoon videos with voice, not stills. Deleted both still-image scheduled posts.
 - Built animated + voiced Friday video (Wan 2.2 + ElevenLabs Sattar), scheduled 2026-12-04 12:30 Cairo (post 6b10766c486adaa0de434d59).
 - HF ZeroGPU quota used up for today → no post tonight. Daily task moved to 21:50 Cairo, posting 22:30.
+- Owner asked for a video tonight anyway: made animated 29-days video from 3 short (2s) Wan clips + voice, scheduled 22:30 Cairo (post 6b1079a9a8d7c139d972b8ab). HF ZeroGPU run limit reached afterwards.

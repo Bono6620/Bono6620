@@ -41,3 +41,9 @@ Never use Disney/Pixar names, characters or logos — style only.
 - Magnific Free: images only (video/voice/music paid-only). Animation via HF Wan 2.2, voice via ElevenLabs.
 - HF free ZeroGPU ≈ 5 clips/day; ElevenLabs free 10k chars/month (resets ~2026-12-15).
 - TikTok API can't like comments or other videos; only text replies.
+
+## Lip-sync (owner wants it exact, always)
+- Tested 2026-12-02: local Wav2Lip on CPU works but smears the cartoon mouth (96px face) — not usable.
+- Magnific `video_speak` (OmniHuman 1.5 image+voice → talking cartoon; Lip Sync 2.0/LatentSync for video)
+  is the right tool but fails on the Free plan. Once the owner upgrades Magnific: voice from ElevenLabs →
+  upload to Magnific → `video_speak` mode `omnihuman` with each scene image (≤15s audio per shot).

@@ -44,6 +44,13 @@ Never use Disney/Pixar names, characters or logos — style only.
 
 ## Lip-sync (owner wants it exact, always)
 - Tested 2026-12-02: local Wav2Lip on CPU works but smears the cartoon mouth (96px face) — not usable.
+- **Free exact lip-sync (use for talking shots, works now):** `elbono/tools/lipsync_render.py spec.json out.mp4`.
+  1. Voice from ElevenLabs → `ffmpeg -i voice.mp3 -ar 16000 -ac 1 voice.wav`.
+  2. `rhubarb -r phonetic -f json -o mouth.json voice.wav` (Rhubarb Lip Sync 1.13 Linux release from GitHub).
+  3. Spec: sheet `elbono/character/elbono_visemes_cut.png` (background removed; for a new outfit make a new
+     viseme sheet in Magnific with `UPE1Eguwny` as reference + `images_remove_background`), background (9:16
+     Magnific scene), voice, mouth, words (ElevenLabs timings), optional punch_in ranges.
+  4. Can be mixed with Wan 2.2 clips for non-talking B-roll.
 - Magnific `video_speak` (OmniHuman 1.5 image+voice → talking cartoon; Lip Sync 2.0/LatentSync for video)
   is the right tool but fails on the Free plan. Once the owner upgrades Magnific: voice from ElevenLabs →
   upload to Magnific → `video_speak` mode `omnihuman` with each scene image (≤15s audio per shot).

@@ -59,8 +59,11 @@ def caption_png(text, path):
 def chunks(words, n=4):
     out, cur = [], []
     for w in words:
-        cur.append(w)
         end_sentence = w["text"].rstrip().endswith((".", "؟", "?", "!", "،", ":"))
+        if end_sentence and not cur and out and len(out[-1]) < n + 1:
+            out[-1].append(w)  # don't start a new caption with a sentence's last word
+            continue
+        cur.append(w)
         if len(cur) >= n or (end_sentence and len(cur) >= 2):
             out.append(cur); cur = []
     if cur:

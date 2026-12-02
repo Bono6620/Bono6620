@@ -23,14 +23,21 @@ Never use Disney/Pixar names, characters or logos — style only.
 ## Daily routine
 1. Check yesterday's analytics (`analytics_get_analytics`), note winners/losers in `elbono/LOG.md`.
 2. Research global + Egyptian TikTok trends (WebSearch). Adapt one format/idea to ElBono — inspired, never copied.
-3. Write 5 scenes (Egyptian Arabic captions, short), generate 5 images (Magnific free plan: 20 images/day).
-4. Build video: `python3 elbono/tools/make_video.py spec.json out.mp4`
-   (needs `pip install pillow numpy`; Pillow with raqm renders Arabic).
+3. **Owner wants real animated cartoon with voice — never post still-image slideshows.**
+   - Script: Egyptian Arabic, ~20s, ≤250 chars.
+   - Voice: ElevenLabs `creative_generate_speech`, voice Sattar `Y65Dz2XsznJl6gZHkXPi`, eleven_v4,
+     generations_count=1 (free plan: 10k chars/month). Status result gives word timings for captions.
+   - 5 images with Magnific (20 free/day), then animate each with Hugging Face
+     `zerogpu-aoti/wan2-2-fp8da-aoti-faster` (input_image = Magnific image URL, 4s, steps 6,
+     prompt describing motion + "mouth moving as he speaks" for talking shots).
+     Free ZeroGPU quota ≈ 5 clips per rolling 24h → one video per day.
+4. Build: `python3 elbono/tools/make_animated.py spec.json out.mp4` (spec: voice, words, clips with
+   start/end on the voice timeline). Needs `pip install pillow numpy`; Pillow with raqm renders Arabic.
 5. Upload: `media_get_media_presigned_url` → PUT → `posts_create` (tiktok, account id above).
-6. Post at 22:00 Cairo (20:00 UTC); Fridays also ~12:30 Cairo.
+6. Post at 22:30 Cairo (20:30 UTC); Fridays also ~12:30 Cairo.
 7. Reply to new comments warmly in Egyptian Arabic.
 
 ## Plan limits (2026-12-02)
-- Magnific Free: images only. Video generation, voiceover, music are paid-only/zero quota.
-  → Videos are animated stills + Arabic captions + synthesized royalty-free pad.
+- Magnific Free: images only (video/voice/music paid-only). Animation via HF Wan 2.2, voice via ElevenLabs.
+- HF free ZeroGPU ≈ 5 clips/day; ElevenLabs free 10k chars/month (resets ~2026-12-15).
 - TikTok API can't like comments or other videos; only text replies.

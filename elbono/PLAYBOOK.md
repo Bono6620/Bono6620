@@ -44,7 +44,9 @@ Never use Disney/Pixar names, characters or logos — style only.
 
 ## Lip-sync (owner wants it exact, always)
 - Tested 2026-12-02: local Wav2Lip on CPU works but smears the cartoon mouth (96px face) — not usable.
-- **Free exact lip-sync (use for talking shots, works now):** `elbono/tools/lipsync_render.py spec.json out.mp4`.
+- **REJECTED by owner 2026-12-02 — don't post this style:** viseme compositor (still bust, only mouth moves).
+  Owner wants full animated character (like the Friday/29-days Wan videos) that speaks like a real person,
+  and multi-character stories where other characters talk with ElBono. Kept only as a last-resort tool: `elbono/tools/lipsync_render.py spec.json out.mp4`.
   1. Voice from ElevenLabs → `ffmpeg -i voice.mp3 -ar 16000 -ac 1 voice.wav`.
   2. `rhubarb -r phonetic -f json -o mouth.json voice.wav` (Rhubarb Lip Sync 1.13 Linux release from GitHub).
   3. Spec: sheet `elbono/character/elbono_visemes_cut.png` (background removed; for a new outfit make a new

@@ -43,6 +43,11 @@ Never use Disney/Pixar names, characters or logos — style only.
 - TikTok API can't like comments or other videos; only text replies.
 
 ## Lip-sync (owner wants it exact, always)
+- **Works free (2026-12-03): HF space `Wan-AI/Wan2.2-S2V`** (image + voice → full animated talking character,
+  mouth/head/eyebrows/hand move with speech; 512x896 16fps). Run `python3 elbono/tools/run_s2v.py img.png voice.wav out.mp4`
+  (needs `pip install gradio_client`; run in background with timeout 7200000; auto-retries dropped connections).
+  Downside: public queue ~1–2h per clip at night → submit all shots in parallel early in the day.
+  Multi-character stories: one S2V clip per line, each character's own image + ElevenLabs voice, then cut together.
 - Tested 2026-12-02: local Wav2Lip on CPU works but smears the cartoon mouth (96px face) — not usable.
 - **REJECTED by owner 2026-12-02 — don't post this style:** viseme compositor (still bust, only mouth moves).
   Owner wants full animated character (like the Friday/29-days Wan videos) that speaks like a real person,

@@ -8,9 +8,12 @@ Python and PowerShell security scripting, news from AV/EDR vendors, and security
 Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 
 ## Cadence
-- 4 posts a week: Mon, Tue, Wed, Thu at 09:00 Cairo (08:00 CET). No Fri/Sat.
+- 5 posts a week: Sun, Mon, Tue, Wed, Thu at 09:00 Cairo (08:00 CET). No Fri/Sat.
 - Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion
-  (how an attack works, defense lesson, myth bust).
+  (how an attack works, defense lesson, myth bust), 1 carousel (PDF document post, 6-9 slides,
+  1080x1350 each, e.g. "7 signs a Windows box is compromised", "zero-days of the week").
+  Carousels are saved and shared most, so they get the best reach.
+- Weekly recap every Thursday is fine as the carousel ("This week's zero-days in 8 slides").
 - Never two posts on the same day. Never fill a slot that already has a scheduled post.
 
 ## Writing rules
@@ -33,6 +36,9 @@ and `post2.html` (script/terminal, blue style). Copy one, change the text, rende
 `node linkedin/render.js in.html out.png`, look at the PNG, fix overflow.
 Footer always: "Mohamed Abo Elnour" + "Follow for ...".
 Upload: zernio media_get_media_presigned_url -> curl -X PUT --data-binary @file -> use publicUrl.
+
+Carousel: render each slide to PNG, combine into one PDF (python img2pdf or Pillow), upload as
+application/pdf, media_items [{type:document,url,title}], platformSpecificData.documentTitle.
 
 ## Scheduling (Zernio)
 call_tool `posts_create_post` with content, media_items [{type:image,url,altText}],

@@ -1,0 +1,61 @@
+# LinkedIn playbook: Mohamed Abo Elnour (cybersecurity)
+
+Account: LinkedIn personal, Zernio account id `6b12bb7ce87bc5e61f545021`, timezone `Africa/Cairo`.
+
+## Topics (only these)
+Ethical hacking, defensive security / blue team, zero-days (newly disclosed + actively exploited),
+Python and PowerShell security scripting, news from AV/EDR vendors, and security news for
+Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
+
+## Cadence
+- 5 posts a week: Sun, Mon, Tue, Wed, Thu at 09:00 Cairo (08:00 CET). No Fri/Sat.
+- Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion
+  (how an attack works, defense lesson, myth bust), 1 carousel (PDF document post, 6-9 slides,
+  1080x1350 each, e.g. "7 signs a Windows box is compromised", "zero-days of the week").
+  Carousels are saved and shared most, so they get the best reach.
+- Weekly recap every Thursday is fine as the carousel ("This week's zero-days in 8 slides").
+- Never two posts on the same day. Never fill a slot that already has a scheduled post.
+
+## Writing rules
+- English. Hook in line 1 (<140 chars), payoff in line 2, short paragraphs, blank line between.
+- 900-1,300 characters. One idea per post.
+- Every fact must come from a real, current source (vendor advisory, CISA KEV, The Hacker News,
+  BleepingComputer, SecurityWeek, securityonline.info, vendor blogs). Verify before writing.
+  Never invent CVEs, numbers, victims or first-person experiences.
+- Scripts: defensive / read-only, correct syntax, explain what to look for. No offensive tooling,
+  no working exploits, no malware.
+- Close with ONE specific question, then the line:
+  "🔔 Follow me for <topic-specific promise>."
+- Max 3 hashtags at the bottom (e.g. #cybersecurity #zeroday #infosec #blueteam #powershell #python).
+- No links in the body. Source link / full script goes in `platformSpecificData.firstComment`.
+- No em dashes, no stock AI words (delve, landscape, game-changer, unleash, robust, crucial).
+
+## Images
+Every post gets one 1080x1350 PNG card. Templates: `linkedin/drafts/post1.html` (news, red alert style)
+and `post2.html` (script/terminal, blue style). Copy one, change the text, render with
+`node linkedin/render.js in.html out.png`, look at the PNG, fix overflow.
+Footer always: "Mohamed Abo Elnour" + "Follow for ...".
+Upload: zernio media_get_media_presigned_url -> curl -X PUT --data-binary @file -> use publicUrl.
+
+Carousel: render each slide to PNG, combine into one PDF (python img2pdf or Pillow), upload as
+application/pdf, media_items [{type:document,url,title}], platformSpecificData.documentTitle.
+
+## Scheduling (Zernio)
+call_tool `posts_create_post` with content, media_items [{type:image,url,altText}],
+platforms [{platform:linkedin, accountId, platformSpecificData:{firstComment}}],
+scheduled_for "YYYY-MM-DDT09:00:00", timezone "Africa/Cairo", idempotency_key "li-<slug>-<date>".
+
+## Comments
+- Reply to every genuine comment within a few hours: short (1-3 sentences), specific to what they said,
+  expert and friendly, often end with a small follow-up question to keep the thread going.
+- Like the comment too (comments_like_inbox_comment).
+- Skip spam, scams, "DM me" bots, crypto, recruiter spam. Never argue; correct politely with a source.
+- Never share personal details, never promise services, never move to DMs.
+- Don't reply twice to the same comment.
+
+## Profile
+Do not change anything on the user's LinkedIn profile. (Follow is already the primary button, set by the user.)
+
+## Never
+Buy engagement, engagement pods, fake accounts, auto-commenting on other people's posts, mass DMs.
+These break LinkedIn rules and get accounts restricted.

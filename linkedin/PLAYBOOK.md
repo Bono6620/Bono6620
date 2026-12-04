@@ -53,6 +53,9 @@ scheduled_for "YYYY-MM-DDT09:00:00", timezone "Africa/Cairo", idempotency_key "l
 - Never share personal details, never promise services, never move to DMs.
 - Don't reply twice to the same comment.
 
+## Profile
+Do not change anything on the user's LinkedIn profile. (Follow is already the primary button, set by the user.)
+
 ## Never
 Buy engagement, engagement pods, fake accounts, auto-commenting on other people's posts, mass DMs.
 These break LinkedIn rules and get accounts restricted.

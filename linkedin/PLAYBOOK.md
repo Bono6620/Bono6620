@@ -17,7 +17,10 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 - Never two posts on the same day. Never fill a slot that already has a scheduled post.
 
 ## Writing rules
-- English. Hook in line 1 (<140 chars), payoff in line 2, short paragraphs, blank line between.
+- Language test (from week of Dec 13): first post Dec 6 got only 22 impressions / 15 reach in 7h.
+  Make 2 of the 5 weekly posts in Egyptian-Arabic-friendly Arabic (tech terms stay in English),
+  3 in English, then compare impressions per language and keep the winner.
+- English (default). Hook in line 1 (<140 chars), payoff in line 2, short paragraphs, blank line between.
 - 900-1,300 characters. One idea per post.
 - Every fact must come from a real, current source (vendor advisory, CISA KEV, The Hacker News,
   BleepingComputer, SecurityWeek, securityonline.info, vendor blogs). Verify before writing.

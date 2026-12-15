@@ -9,6 +9,8 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 
 ## Cadence
 - 10 posts a week: Sun–Thu at 09:00 AND 17:00 Cairo (2 a day, ~44 a month). No Fri/Sat. 09:00 = news/zero-day; 17:00 = script, explainer, carousel or second news.
+- BREAKING NEWS (user's standing order, Dec 15): anything new and important (exploited zero-day, emergency patch, major breach/takedown) published in the last ~24h is posted IMMEDIATELY with publishNow: true, not held for a slot. Verify facts first (scrape the source), image + sources in first comment as usual. Keep at least ~3h between two posts; if the next scheduled post is within 3h, post the breaking one now anyway and push the less urgent scheduled one to a later free slot. Any day of the week.
+- A fresh news item already sitting in the schedule days away gets moved earlier (posts_update) so it doesn't go stale.
 - Before writing, run posts_list status=published (LinkedIn) and skip any topic/CVE already posted in the last 14 days. No duplicates.
 - Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion
   (how an attack works, defense lesson, myth bust), 1 carousel (PDF document post, 6-9 slides,

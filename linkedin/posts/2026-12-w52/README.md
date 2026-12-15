@@ -1,7 +1,10 @@
-# Week 52 (scheduled Dec 15)
+# Week 52 (prepared Dec 15)
 
 | Cairo time | Post | Zernio ID | Media |
 |---|---|---|---|
-| Sun Dec 20 09:00 | Apple 347 fixes, exploited libxslt (Arabic A/B) | 6b2184410813a9779927ccbf | apple.png |
+| Tue Dec 15 20:22 | Akira takedown (Arabic, BREAKING, published now) | 6b218548e682bb9c90d04908 | akira.png |
+| Wed Dec 16 13:00 | Apple 347 fixes, exploited libxslt (Arabic; moved up from Dec 20) | 6b2184410813a9779927ccbf | apple.png |
+| Sun Dec 20 09:00 | Intel Etherscape VM escape | 6b2185796f366f79d2cda8b7 | etherscape.png |
 | Sun Dec 20 17:00 | Carousel: 5 bugs attackers used (week 51) | 6b21844c65a400c84f52527c | weekly-recap.pdf |
 | Mon Dec 21 09:00 | Fortinet FortiManager CVE-2026-147577 | 6b2184560f67872b3ac8b05a | fortinet.png |
+| Mon Dec 21 17:00 | PowerShell: suspicious services (T1543.003) | 6b2185766f366f79d2cda8a0 | services.png |

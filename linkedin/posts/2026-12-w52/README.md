@@ -3,6 +3,7 @@
 | Cairo time | Post | Zernio ID | Media |
 |---|---|---|---|
 | Tue Dec 15 20:22 | Akira takedown (Arabic, BREAKING, published now) | 6b218548e682bb9c90d04908 | akira.png |
+| Tue Dec 15 22:30 | Predator spyware zero-day supply chain (Amnesty) | 6b218601bc26df5c0838fbbf | predator.png |
 | Wed Dec 16 13:00 | Apple 347 fixes, exploited libxslt (Arabic; moved up from Dec 20) | 6b2184410813a9779927ccbf | apple.png |
 | Sun Dec 20 09:00 | Intel Etherscape VM escape | 6b2185796f366f79d2cda8b7 | etherscape.png |
 | Sun Dec 20 17:00 | Carousel: 5 bugs attackers used (week 51) | 6b21844c65a400c84f52527c | weekly-recap.pdf |

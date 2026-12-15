@@ -11,3 +11,7 @@
 | Mon Dec 21 17:00 | PowerShell: suspicious services (T1543.003) | 6b2185766f366f79d2cda8a0 | services.png |
 | Tue Dec 22 09:00 | Turntag ICS malware (Arabic A/B) | 6b2195419ad155250aad4ec2 | turntag.png |
 | Tue Dec 22 17:00 | Cisco Secure Email Gateway CVE-2026-131530 | 6b2195471f04fdea19e9f99e | ciscoseg.png |
+| Wed Dec 23 09:00 | Deutz SerDia supply chain (deutz.md) | 6b21969aecbe009e6aa2633a |
+| Wed Dec 23 17:00 | Python CISA KEV watcher (kevpy.md, kev_watch.py) | 6b2196a506109a8fda3a3388 |
+| Thu Dec 24 09:00 | EU sanctions, supermarket fridges (eufridge-ar.md, Arabic) | 6b2196aa650418f16942a8f5 |
+| Thu Dec 24 17:00 | Explainer: CVSS is not risk (cvss.md) | 6b2196af7afd1c6bedf65f53 |

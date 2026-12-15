@@ -9,6 +9,7 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 
 ## Cadence
 - 10 posts a week: Sun–Thu at 09:00 AND 17:00 Cairo (2 a day, ~44 a month). No Fri/Sat. 09:00 = news/zero-day; 17:00 = script, explainer, carousel or second news.
+- Before writing, run posts_list status=published (LinkedIn) and skip any topic/CVE already posted in the last 14 days. No duplicates.
 - Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion
   (how an attack works, defense lesson, myth bust), 1 carousel (PDF document post, 6-9 slides,
   1080x1350 each, e.g. "7 signs a Windows box is compromised", "zero-days of the week").

@@ -56,6 +56,7 @@ scheduled_for "YYYY-MM-DDT09:00:00", timezone "Africa/Cairo", idempotency_key "l
   expert and friendly, often end with a small follow-up question to keep the thread going.
 - Like the comment too (comments_like_inbox_comment).
 - Skip spam, scams, "DM me" bots, crypto, recruiter spam. Never argue; correct politely with a source.
+- A real, on-topic comment still gets a reply even if it ends with a link to the commenter's own blog/newsletter (e.g. Cyril Simonnet, CRO at Sekoia.io). Reply to the substance and never mention or promote the link. Only skip pure spam with no real content.
 - Never share personal details, never promise services, never move to DMs.
 - Don't reply twice to the same comment.
 

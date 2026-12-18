@@ -1,0 +1,68 @@
+# LinkedIn playbook: Mohamed Abo Elnour (cybersecurity)
+
+Account: LinkedIn personal, Zernio account id `6b12bb7ce87bc5e61f545021`, timezone `Africa/Cairo`.
+
+## Topics (only these)
+Ethical hacking, defensive security / blue team, zero-days (newly disclosed + actively exploited),
+Python and PowerShell security scripting, news from AV/EDR vendors, and security news for
+Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
+
+## Cadence
+- 10 posts a week: Sun–Thu at 09:00 AND 17:00 Cairo (2 a day, ~44 a month). No Fri/Sat. 09:00 = news/zero-day; 17:00 = script, explainer, carousel or second news.
+- BREAKING NEWS (user's standing order, Dec 15): anything new and important (exploited zero-day, emergency patch, major breach/takedown) published in the last ~24h is posted IMMEDIATELY with publishNow: true, not held for a slot. Verify facts first (scrape the source), image + sources in first comment as usual. Keep at least ~3h between two posts; if the next scheduled post is within 3h, post the breaking one now anyway and push the less urgent scheduled one to a later free slot. Any day of the week.
+- A fresh news item already sitting in the schedule days away gets moved earlier (posts_update) so it doesn't go stale.
+- Before writing, run posts_list status=published (LinkedIn) and skip any topic/CVE already posted in the last 14 days. No duplicates.
+- Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion
+  (how an attack works, defense lesson, myth bust), 1 carousel (PDF document post, 6-9 slides,
+  1080x1350 each, e.g. "7 signs a Windows box is compromised", "zero-days of the week").
+  Carousels are saved and shared most, so they get the best reach.
+- Weekly recap every Thursday is fine as the carousel ("This week's zero-days in 8 slides").
+- Never two posts on the same day. Never fill a slot that already has a scheduled post.
+
+## Writing rules
+- Language test (from week of Dec 13): first post Dec 6 got only 22 impressions / 15 reach in 7h.
+  Make 2 of the 5 weekly posts in Egyptian-Arabic-friendly Arabic (tech terms stay in English),
+  3 in English, then compare impressions per language and keep the winner.
+- English (default). Hook in line 1 (<140 chars), payoff in line 2, short paragraphs, blank line between.
+- 900-1,300 characters. One idea per post.
+- Every fact must come from a real, current source (vendor advisory, CISA KEV, The Hacker News,
+  BleepingComputer, SecurityWeek, securityonline.info, vendor blogs). Verify before writing.
+  Never invent CVEs, numbers, victims or first-person experiences.
+- Scripts: defensive / read-only, correct syntax, explain what to look for. No offensive tooling,
+  no working exploits, no malware.
+- Close with ONE specific question, then the line:
+  "🔔 Follow me for <topic-specific promise>."
+- Max 3 hashtags at the bottom (e.g. #cybersecurity #zeroday #infosec #blueteam #powershell #python).
+- No links in the body. Source link / full script goes in `platformSpecificData.firstComment`.
+- No em dashes, no stock AI words (delve, landscape, game-changer, unleash, robust, crucial).
+
+## Images
+Every post gets one 1080x1350 PNG card. Templates: `linkedin/drafts/post1.html` (news, red alert style)
+and `post2.html` (script/terminal, blue style). Copy one, change the text, render with
+`node linkedin/render.js in.html out.png`, look at the PNG, fix overflow.
+Footer always: "Mohamed Abo Elnour" + "Follow for ...".
+Upload: zernio media_get_media_presigned_url -> curl -X PUT --data-binary @file -> use publicUrl.
+
+Carousel: render each slide to PNG, combine into one PDF (python img2pdf or Pillow), upload as
+application/pdf, media_items [{type:document,url,title}], platformSpecificData.documentTitle.
+
+## Scheduling (Zernio)
+call_tool `posts_create_post` with content, media_items [{type:image,url,altText}],
+platforms [{platform:linkedin, accountId, platformSpecificData:{firstComment}}],
+scheduled_for "YYYY-MM-DDT09:00:00", timezone "Africa/Cairo", idempotency_key "li-<slug>-<date>".
+
+## Comments
+- Reply to every genuine comment within a few hours: short (1-3 sentences), specific to what they said,
+  expert and friendly, often end with a small follow-up question to keep the thread going.
+- Like the comment too (comments_like_inbox_comment).
+- Skip spam, scams, "DM me" bots, crypto, recruiter spam. Never argue; correct politely with a source.
+- A real, on-topic comment still gets a reply even if it ends with a link to the commenter's own blog/newsletter (e.g. Cyril Simonnet, CRO at Sekoia.io). Reply to the substance and never mention or promote the link. Only skip pure spam with no real content.
+- Never share personal details, never promise services, never move to DMs.
+- Don't reply twice to the same comment.
+
+## Profile
+Do not change anything on the user's LinkedIn profile. (Follow is already the primary button, set by the user.)
+
+## Never
+Buy engagement, engagement pods, fake accounts, auto-commenting on other people's posts, mass DMs.
+These break LinkedIn rules and get accounts restricted.

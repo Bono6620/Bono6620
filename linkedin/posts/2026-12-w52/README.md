@@ -20,3 +20,4 @@
 | Fri Dec 18 15:41 | BREAKING: SAP NetWeaver CVE-2026-120017 exploited (sapsaml.md) | 6b2537f8c62d580c095f87e9 | sapsaml.png |
 | Fri Dec 18 20:00 | BREAKING: IIS2Bleed CVE-2026-145705 (iis2bleed.md) | 6b25393c980b1828329fbf17 | iis2bleed.png |
 | Sat Dec 19 12:00 | BREAKING: FortiWeb CVE-2026-142383 (fortiweb-ar.md, Arabic) | 6b253963980b1828329fbfc9 | fortiweb.png |
+| Sat Dec 19 16:00 | BREAKING: ONLYOFFICE zero-day CVE-2026-142119 (onlyoffice.md) | 6b253ebd3e3a8f585e27f273 | onlyoffice.png |

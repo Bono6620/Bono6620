@@ -16,3 +16,4 @@
 | Thu Dec 24 09:00 | EU sanctions, supermarket fridges (eufridge-ar.md, Arabic) | 6b2196aa650418f16942a8f5 | eufridge.png |
 | Thu Dec 24 17:00 | Explainer: CVSS is not risk (cvss.md) | 6b2196af7afd1c6bedf65f53 | cvss.png |
 | Wed Dec 16 20:00 | BREAKING: VMware vCenter CVE-2026-123903 exploited (vcenter.md) | 6b22b714e5c6533d4f1cce16 | vcenter.png |
+| Fri Dec 18 08:52 | BREAKING: Cisco ASA/FTD CVE-2026-131524 exploited (ciscoasa.md) | 6b24d80acc492798281db926 | ciscoasa.png |

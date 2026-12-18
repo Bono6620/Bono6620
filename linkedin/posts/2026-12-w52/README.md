@@ -22,3 +22,4 @@
 | Sat Dec 19 12:00 | BREAKING: FortiWeb CVE-2026-142383 (fortiweb-ar.md, Arabic) | 6b253963980b1828329fbfc9 | fortiweb.png |
 | Sat Dec 19 16:00 | BREAKING: ONLYOFFICE zero-day CVE-2026-142119 (onlyoffice.md) | 6b253ebd3e3a8f585e27f273 | onlyoffice.png |
 | Sat Dec 19 20:00 | BREAKING: Barracuda ESG CVE-2026-151754 (barracuda-ar.md, Arabic) | 6b2541de258d14ef09589f1f | barracuda.png |
+| Sat Dec 19 09:00 | BREAKING: PingAM CVE-2026-133146 exploited (pingam.md) | 6b258bd070e93981ea68d253 | pingam.png |

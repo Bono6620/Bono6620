@@ -25,3 +25,4 @@
 | Sat Dec 19 09:00 | BREAKING: PingAM CVE-2026-133146 exploited (pingam.md) | 6b258bd070e93981ea68d253 | pingam.png |
 | Mon Dec 21 13:00 | BREAKING: SonicWall SMA 1000 CVE-2026-152654 (../2026-12-w53/sonicwall-ar.md, Arabic) | 6b28d36d198a3d263b89e2c2 | sonicwall.png |
 | Tue Dec 22 08:26 | BREAKING: HMRC breach via unpatched WebLogic (hmrc.md) | 6b2a17f2758d767628ae2281 | hmrc.png |
+| Thu Dec 24 12:00 | BREAKING: iOS zero-day CVE-2026-145459 (ios-zeroday-ar.md, Arabic) | 6b2ca22e66c5e5abf1e7c756 | ioszd.png |

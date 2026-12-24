@@ -8,8 +8,8 @@ Python and PowerShell security scripting, news from AV/EDR vendors, and security
 Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 
 ## Cadence
-- 10 posts a week: Sun–Thu at 09:00 AND 17:00 Cairo (2 a day, ~44 a month). No Fri/Sat. 09:00 = news/zero-day; 17:00 = script, explainer, carousel or second news.
-- BREAKING NEWS (user's standing order, Dec 15): anything new and important (exploited zero-day, emergency patch, major breach/takedown) published in the last ~24h is posted IMMEDIATELY with publishNow: true, not held for a slot. Verify facts first (scrape the source), image + sources in first comment as usual. Keep at least ~3h between two posts; if the next scheduled post is within 3h, post the breaking one now anyway and push the less urgent scheduled one to a later free slot. Any day of the week.
+- ONE post a day (user decision, Dec 24, after reach dropped from 50-175 to 5-34 impressions per post while posting 3-4 a day): Sun–Thu at 09:00 Cairo only. No 17:00 slot, no Fri/Sat. Alternate news/zero-day days with script/explainer days; about 2 of 5 in Arabic.
+- BREAKING NEWS (user's standing order): something new and important (exploited zero-day, emergency patch, major breach/takedown from the last ~24h) still goes out fast, but it TAKES THE DAY'S SLOT instead of being added on top. If today's 09:00 post hasn't gone out yet, publish the breaking post now (or at 09:00) and move the displaced evergreen post to the next free Sun–Thu 09:00 slot. If today's post already went out, schedule the breaking one for the next day's 09:00 slot (or publish now only if it is truly critical, e.g. a mass-exploited zero-day in Windows/iOS/Android/Chrome/major firewall), and shift the rest. Never more than one post in a calendar day except that critical case.
 - A fresh news item already sitting in the schedule days away gets moved earlier (posts_update) so it doesn't go stale.
 - Before writing, run posts_list status=published (LinkedIn) and skip any topic/CVE already posted in the last 14 days. No duplicates.
 - Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion

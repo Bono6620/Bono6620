@@ -1,0 +1,21 @@
+# One post a day from Dec 24 (Sun–Thu 09:00 Cairo)
+
+User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while posting 3-4 a day.
+
+| Date | Post | Zernio ID |
+|---|---|---|
+| Thu Dec 24 09:00 | iOS zero-day CVE-2026-145459 (Arabic) | 6b2ca22e66c5e5abf1e7c756 |
+| Sun Dec 27 09:00 | PowerShell scheduled tasks | 6b254283e1d69d08502947a3 |
+| Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
+| Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |
+| Wed Dec 30 09:00 | PowerShell new admins 4720/4732 | 6b28de495e39832a6493b8ee |
+| Thu Dec 31 09:00 | 5 lessons from December 2026 | 6b297fe567be8a4c531f4e1c |
+| Sun Jan 3 09:00 | CVSS is not risk | 6b2196af7afd1c6bedf65f53 |
+| Mon Jan 4 09:00 | 5 phone settings (Arabic) | 6b2553fea9d2db5920765779 |
+| Tue Jan 5 09:00 | Python webshell hunt | 6b297fda9690583e7ace7f5b |
+| Wed Jan 6 09:00 | MFA fatigue (Arabic) | 6b28de55cf1d5b1da1cfae0e |
+| Thu Jan 7 09:00 | machineKey explainer (Arabic) | 6b2542c33924b7e1f9cf9d60 |
+| Sun Jan 10 09:00 | Free Blue Team roadmap (Arabic) | 6b28d85910538cb11bb2f68e |
+| Mon Jan 11 09:00 | EU fridges sanctions (Arabic) - stale news by then, replace or delete | 6b2196aa650418f16942a8f5 |
+
+Any of these can be pushed back when breaking news takes a 09:00 slot.

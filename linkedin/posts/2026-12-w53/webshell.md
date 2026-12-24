@@ -21,7 +21,7 @@ for d, _, fs in os.walk(ROOT):
 
 ---
 
-This month, a lot of the bugs I covered ended the same way: the attacker drops a webshell and comes back whenever they like.
+In December, a lot of the bugs I covered ended the same way: the attacker drops a webshell and comes back whenever they like.
 
 A webshell is just a small script file on your web server. A .php, .jsp or .aspx. It sits next to your real pages and runs commands for whoever calls it.
 
@@ -40,7 +40,7 @@ How to read the output:
 
 It's read-only. It opens files, it doesn't change or delete anything.
 
-Before the year ends, it's a 2-minute check worth running on every internet-facing web server.
+It's a 2-minute check worth running on every internet-facing web server.
 
 Have you ever found a webshell in the wild? Where was it hiding? 👇
 

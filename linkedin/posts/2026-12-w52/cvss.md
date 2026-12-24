@@ -33,7 +33,7 @@ The order I'd use instead:
 
 A 9.8 on an isolated lab box can wait a sprint. A 6.5 in KEV on your email gateway can't wait the weekend.
 
-Want the script? I shared a 20-line Python KEV watcher yesterday. It's on my profile.
+Want the script? I shared a 20-line Python KEV watcher on Dec 23. It's on my profile.
 
 How does your team prioritize today: CVSS, KEV, EPSS, or gut feeling? 👇
 

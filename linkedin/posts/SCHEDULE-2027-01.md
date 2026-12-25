@@ -21,6 +21,6 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Wed Jan 6 09:00 | MFA fatigue (Arabic) | 6b28de55cf1d5b1da1cfae0e |
 | Thu Jan 7 09:00 | machineKey explainer (Arabic) | 6b2542c33924b7e1f9cf9d60 |
 | Sun Jan 10 09:00 | Free Blue Team roadmap (Arabic) | 6b28d85910538cb11bb2f68e |
-| Mon Jan 11 09:00 | EU fridges sanctions (Arabic) - stale news by then, replace or delete | 6b2196aa650418f16942a8f5 |
+| Mon Jan 11 09:00 | Python Linux persistence hunt (replaced stale EU fridges post, deleted) | 6b2edad21fcfed685e966373 |
 
 Any of these can be pushed back when breaking news takes a 09:00 slot.

@@ -20,6 +20,8 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 - Weekly recap every Thursday is fine as the carousel ("This week's zero-days in 8 slides").
 - Never two posts on the same day (except zero-days, see above). Never fill a slot that already has a scheduled post.
 
+- ZERO-DAY FIXED FOLLOW-UP (user's order, Dec 25): "ولو في اي حاجه من zero day انحلت تنزل بوست ليها علي طول في وقتها أنها انحلت و انحلت ازاي". When a zero-day we posted unpatched gets a fix, publish a follow-up IMMEDIATELY (publishNow): that it's fixed and exactly how (versions, KB/patch, workaround, steps). Vendor advisory link first in the first comment. Track open ones in posts/ZERODAY-WATCH.md.
+
 ## Sources for zero-days (user asked: trusted, with primary references)
 - PRIMARY, check first: CISA KEV JSON feed (https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), Microsoft MSRC update guide, Apple security releases (support.apple.com/en-us/100100), Chrome Releases blog ("exploit ... exists in the wild"), the vendor's own advisory, national CERTs (CISA, UK NCSC, Dutch NCSC, Canadian Cyber Centre).
 - NEWS, well-sourced: SecurityWeek, BleepingComputer, The Hacker News, Help Net Security, The Record.

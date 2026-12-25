@@ -6,6 +6,7 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 |---|---|---|
 | Thu Dec 24 09:00 | iOS zero-day CVE-2026-145459 (Arabic) | 6b2ca22e66c5e5abf1e7c756 |
 | Fri Dec 25 21:30 | BREAKING (published now): Anacron backdoor, Debian/Ubuntu/Kali (Arabic) | 6b2ec465198cf3d4292851a7 |
+| Fri Dec 25 21:33 | ZERO-DAYS (published now): PaperCut + ServiceNow | 6b2ec4f1cf03345deac097da |
 | Sun Dec 27 09:00 | BREAKING: Trellix HX EDR zero-day | 6b2ec27b5b69c5f635c91d77 |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |

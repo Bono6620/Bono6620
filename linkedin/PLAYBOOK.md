@@ -9,7 +9,8 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 
 ## Cadence
 - ONE post a day (user decision, Dec 24, after reach dropped from 50-175 to 5-34 impressions per post while posting 3-4 a day): Sun–Thu at 09:00 Cairo only. No 17:00 slot, no Fri/Sat. Alternate news/zero-day days with script/explainer days; about 2 of 5 in Arabic.
-- BREAKING NEWS (user's standing order): something new and important (exploited zero-day, emergency patch, major breach/takedown from the last ~24h) still goes out fast, but it TAKES THE DAY'S SLOT instead of being added on top. If today's 09:00 post hasn't gone out yet, publish the breaking post now (or at 09:00) and move the displaced evergreen post to the next free Sun–Thu 09:00 slot. If today's post already went out, schedule the breaking one for the next day's 09:00 slot (or publish now only if it is truly critical, e.g. a mass-exploited zero-day in Windows/iOS/Android/Chrome/major firewall), and shift the rest. Never more than one post in a calendar day except that critical case.
+- ZERO-DAYS (user's standing order, Dec 25, verbatim: "اي فرنبلتي zero day اول لما تعرفها تنزلها علي طول حتي بدون موافقتي"): any zero-day / actively exploited vulnerability, as soon as it is found and verified, is PUBLISHED IMMEDIATELY (publishNow, or scheduled 1-2 minutes ahead), any day of the week including Fri/Sat, WITHOUT asking the user. This overrides the one-post-a-day rule; do not move it to a 09:00 slot. Do not move the day's scheduled evergreen post either, unless both would land within ~3 hours of each other (then push the evergreen one to the next free Sun–Thu 09:00 slot). Still verify facts from the vendor/primary source, skip anything already posted in the last 14 days, and make the image + first-comment sources as usual. Tell the user briefly after publishing.
+- OTHER BREAKING NEWS (major breach, takedown, emergency patch with no exploitation): still goes out fast but takes a 09:00 slot instead of being added on top: today's if it hasn't gone out yet, otherwise the next one, shifting the displaced post to the next free Sun–Thu 09:00 slot.
 - A fresh news item already sitting in the schedule days away gets moved earlier (posts_update) so it doesn't go stale.
 - Before writing, run posts_list status=published (LinkedIn) and skip any topic/CVE already posted in the last 14 days. No duplicates.
 - Mix per week: 2 news/zero-day posts, 1 script post (Python or PowerShell), 1 explainer/opinion
@@ -17,7 +18,7 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
   1080x1350 each, e.g. "7 signs a Windows box is compromised", "zero-days of the week").
   Carousels are saved and shared most, so they get the best reach.
 - Weekly recap every Thursday is fine as the carousel ("This week's zero-days in 8 slides").
-- Never two posts on the same day. Never fill a slot that already has a scheduled post.
+- Never two posts on the same day (except zero-days, see above). Never fill a slot that already has a scheduled post.
 
 ## Writing rules
 - Language test (from week of Dec 13): first post Dec 6 got only 22 impressions / 15 reach in 7h.

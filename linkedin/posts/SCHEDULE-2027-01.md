@@ -8,6 +8,8 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Fri Dec 25 21:30 | BREAKING (published now): Anacron backdoor, Debian/Ubuntu/Kali (Arabic) | 6b2ec465198cf3d4292851a7 |
 | Fri Dec 25 21:33 | ZERO-DAYS (published now): PaperCut + ServiceNow | 6b2ec4f1cf03345deac097da |
 | Fri Dec 25 21:36 | ZERO-DAY (published now): Trellix HX EDR | 6b2ec27b5b69c5f635c91d77 |
+| Fri Dec 25 22:44 | ZERO-DAY (published now): Quantum CatDV | 6b2ed59027f129292fe40fb5 |
+| Fri Dec 25 22:47 | ZERO-DAY (published now): Movable Type (Arabic) | 6b2ed66d27f129292fe412e9 |
 | Sun Dec 27 09:00 | PowerShell scheduled tasks | 6b254283e1d69d08502947a3 |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |

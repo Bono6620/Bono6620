@@ -20,6 +20,11 @@ Microsoft/Windows, Linux, ChromeOS/Chrome, Android, iOS/Apple.
 - Weekly recap every Thursday is fine as the carousel ("This week's zero-days in 8 slides").
 - Never two posts on the same day (except zero-days, see above). Never fill a slot that already has a scheduled post.
 
+## Sources for zero-days (user asked: trusted, with primary references)
+- PRIMARY, check first: CISA KEV JSON feed (https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), Microsoft MSRC update guide, Apple security releases (support.apple.com/en-us/100100), Chrome Releases blog ("exploit ... exists in the wild"), the vendor's own advisory, national CERTs (CISA, UK NCSC, Dutch NCSC, Canadian Cyber Centre).
+- NEWS, well-sourced: SecurityWeek, BleepingComputer, The Hacker News, Help Net Security, The Record.
+- Never post on one unconfirmed news report. Confirm with a primary source and put that link FIRST in the first comment.
+
 ## Writing rules
 - Language test (from week of Dec 13): first post Dec 6 got only 22 impressions / 15 reach in 7h.
   Make 2 of the 5 weekly posts in Egyptian-Arabic-friendly Arabic (tech terms stay in English),

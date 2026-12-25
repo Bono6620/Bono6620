@@ -7,7 +7,8 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Thu Dec 24 09:00 | iOS zero-day CVE-2026-145459 (Arabic) | 6b2ca22e66c5e5abf1e7c756 |
 | Fri Dec 25 21:30 | BREAKING (published now): Anacron backdoor, Debian/Ubuntu/Kali (Arabic) | 6b2ec465198cf3d4292851a7 |
 | Fri Dec 25 21:33 | ZERO-DAYS (published now): PaperCut + ServiceNow | 6b2ec4f1cf03345deac097da |
-| Sun Dec 27 09:00 | BREAKING: Trellix HX EDR zero-day | 6b2ec27b5b69c5f635c91d77 |
+| Fri Dec 25 21:36 | ZERO-DAY (published now): Trellix HX EDR | 6b2ec27b5b69c5f635c91d77 |
+| Sun Dec 27 09:00 | PowerShell scheduled tasks | 6b254283e1d69d08502947a3 |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |
 | Wed Dec 30 09:00 | PowerShell new admins 4720/4732 | 6b28de495e39832a6493b8ee |
@@ -19,6 +20,5 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Thu Jan 7 09:00 | machineKey explainer (Arabic) | 6b2542c33924b7e1f9cf9d60 |
 | Sun Jan 10 09:00 | Free Blue Team roadmap (Arabic) | 6b28d85910538cb11bb2f68e |
 | Mon Jan 11 09:00 | EU fridges sanctions (Arabic) - stale news by then, replace or delete | 6b2196aa650418f16942a8f5 |
-| Tue Jan 12 09:00 | PowerShell scheduled tasks (moved for Trellix) | 6b254283e1d69d08502947a3 |
 
 Any of these can be pushed back when breaking news takes a 09:00 slot.

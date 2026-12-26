@@ -24,5 +24,6 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Mon Jan 11 09:00 | Python Linux persistence hunt (replaced stale EU fridges post, deleted) | 6b2edad21fcfed685e966373 |
 | Tue Jan 12 09:00 | PowerShell Defender exclusions audit | 6b2eef799f0e8eb5b9346628 |
 | Wed Jan 13 09:00 | Zero-day vs N-day vs KEV explainer (Arabic) | 6b2eef7c8ace34c557fc7c15 |
+| Thu Jan 14 09:00 | PowerShell RDP logons audit | 6b2f44d87ca5f005f6ed3f12 |
 
 Any of these can be pushed back when breaking news takes a 09:00 slot.

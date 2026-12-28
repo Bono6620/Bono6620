@@ -13,6 +13,7 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Sun Dec 27 09:00 | PowerShell scheduled tasks | 6b254283e1d69d08502947a3 |
 | Sun Dec 27 13:53 | Windows SMB unpatched CVE-2026-126983 (user request, immediate) | 6b30fc318e6c5367a56a81b0 |
 | Mon Dec 28 14:09 | Apache ActiveMQ RCE CVE-2026-149118, patched (user request, immediate) | 6b325181b9fac48911e8e179 |
+| Mon Dec 28 19:24 | Cacti unpatched auth bypass GHSA-qpc4-4j9q-wc9g, Arabic (user request, immediate) | 6b329b4f4de5013829e7f7fd |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |
 | Wed Dec 30 09:00 | PowerShell new admins 4720/4732 | 6b28de495e39832a6493b8ee |

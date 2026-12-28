@@ -18,6 +18,7 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Mon Dec 28 19:27 | Vim modeline RCE CVE-2026-160591, patched 9.2.1608, Arabic (user request, immediate) | 6b329bf0cba6b282389c6666 |
 | Mon Dec 28 21:19 | Rocket TE Web CVE-2026-155261 exploited (CISA KEV Dec 28), fix 10.3.1.5, English (zero-day, immediate) | 6b32b62f7307f4129f8f253a |
 | Mon Dec 28 21:21 | Daily breach roundup #1: Coinbase, Blackboard, Mistral, Vodafone, Rogers, Springer Nature (with weak point per company), Arabic | 6b32b6c5575c5c4ffed7ad9d |
+| Mon Dec 28 23:09 | HaloPSA Halo2Shell zero-day (exploited on self-hosted, patch out), English (zero-day, immediate) | 6b32cff3c4a738b853d12eea |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |
 | Wed Dec 30 09:00 | PowerShell new admins 4720/4732 | 6b28de495e39832a6493b8ee |

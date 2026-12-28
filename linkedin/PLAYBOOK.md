@@ -74,3 +74,12 @@ Do not change anything on the user's LinkedIn profile. (Follow is already the pr
 ## Never
 Buy engagement, engagement pods, fake accounts, auto-commenting on other people's posts, mass DMs.
 These break LinkedIn rules and get accounts restricted.
+
+## DAILY BREACH ROUNDUP (user request, Dec 28)
+- One post EVERY day (all 7 days), published around 17:38 Cairo: companies confirmed breached/hit by a cyberattack in the last 24h (first one covered 48h).
+- For EACH company: what happened, what data leaked, and "🔓 نقطة الضعف" = HOW attackers got in (the weakness: SSO misconfig, logic bug, stolen creds, unpatched CVE, phishing...). The user insists on this line. If the company hasn't disclosed it, say "لسه ما اتعلنتش" with what IS known; never guess.
+- Only incidents confirmed by the company or a regulator, reported by SecurityWeek, BleepingComputer, The Record, THN, Help Net. Every source link in the firstComment.
+- Skip companies already covered in an earlier roundup unless the root cause was newly disclosed (then add "UPDATE: now we know how they got in").
+- Mostly Arabic (the user asked in Arabic); end with the follow CTA; max 3 hashtags; card() image (tag BREACHES, rows = company → impact).
+- If no confirmed breaches that day, skip the post (don't pad).
+- This is separate from the 09:00 evergreen slot and from zero-days (zero-days still go out immediately, alone).

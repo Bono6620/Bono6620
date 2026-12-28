@@ -16,6 +16,7 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Mon Dec 28 19:24 | Cacti unpatched auth bypass GHSA-qpc4-4j9q-wc9g, Arabic (user request, immediate) | 6b329b4f4de5013829e7f7fd |
 | Mon Dec 28 19:26 | Adminer pre-auth RCE GHSA-ppcf-545x-q33p, patched 6.3.4 (user request, immediate) | 6b329ba6df4011191e58581f |
 | Mon Dec 28 19:27 | Vim modeline RCE CVE-2026-160591, patched 9.2.1608, Arabic (user request, immediate) | 6b329bf0cba6b282389c6666 |
+| Mon Dec 28 21:19 | Rocket TE Web CVE-2026-155261 exploited (CISA KEV Dec 28), fix 10.3.1.5, English (zero-day, immediate) | 6b32b62f7307f4129f8f253a |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |
 | Wed Dec 30 09:00 | PowerShell new admins 4720/4732 | 6b28de495e39832a6493b8ee |

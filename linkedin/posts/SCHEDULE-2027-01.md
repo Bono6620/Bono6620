@@ -43,3 +43,6 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-29 14:55Z | breach #4 Phoenix Contact | AR | published | 6b33c9db987451516b3f9e3c |
 | 2026-12-29 15:51Z | breach #5 Google Gemini 4 code theft | AR | published | 6b33d6f93f7380409b85371d |
 | 2026-12-29 16:50Z | breach #6 State of Wyoming | AR | published | 6b33e4e6bcd699dbe16d9907 |
+| 2026-12-29 19:22Z | ZERO-DAY KEV Nu Html Checker CVE-2026-161211 | EN | published | 6b3408616f99321ca42bf01e |
+| 2026-12-29 19:22Z | ZERO-DAY KEV GLPI GenericObject CVE-2026-52728 + GLPI CVE-2020-15175 | AR | published | 6b340889fe1024931081cabb |
+| 2026-12-29 19:23Z | ZERO-DAY KEV CAREL boss CVE-2026-149358 | EN | published | 6b340894fe1024931081cae9 |

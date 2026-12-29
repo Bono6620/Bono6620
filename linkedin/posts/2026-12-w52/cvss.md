@@ -39,4 +39,4 @@ How does your team prioritize today: CVSS, KEV, EPSS, or gut feeling? 👇
 
 🔔 Follow me for vulnerability management that matches how attackers think.
 
-#cybersecurity #vulnerabilitymanagement #infosec
+#Cybersecurity #VulnerabilityManagement #PatchManagement #CISA

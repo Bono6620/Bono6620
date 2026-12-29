@@ -35,4 +35,4 @@ Which edge device in your network gets patched last? 👇
 
 🔔 Follow me for zero-day alerts explained in plain English.
 
-#cybersecurity #NetworkSecurity #infosec
+#Cybersecurity #ZeroDay #NetworkSecurity #Cisco #Fortinet

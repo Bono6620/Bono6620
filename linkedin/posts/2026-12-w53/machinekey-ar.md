@@ -41,4 +41,4 @@ ThreatsEye (ONLYOFFICE ViewState zero-day): https://threatseye.io/blog/cisa-adds
 
 🔔 تابعني عشان توصلك أخطر الثغرات بشرح بسيط.
 
-#cybersecurity #dotnet #infosec
+#Cybersecurity #VulnerabilityManagement #Microsoft #DotNet

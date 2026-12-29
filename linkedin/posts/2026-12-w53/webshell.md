@@ -46,4 +46,4 @@ Have you ever found a webshell in the wild? Where was it hiding? 👇
 
 🔔 Follow me for blue-team scripts you can run today.
 
-#cybersecurity #Python #blueteam
+#Cybersecurity #ThreatHunting #Python #WebSecurity #Linux

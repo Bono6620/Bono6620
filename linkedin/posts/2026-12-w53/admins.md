@@ -41,4 +41,4 @@ How many local admins are on your average server? 👇
 
 🔔 Follow me for blue-team scripts you can run today.
 
-#cybersecurity #PowerShell #blueteam
+#Cybersecurity #PowerShell #ThreatHunting #Windows #BlueTeam

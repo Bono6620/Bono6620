@@ -28,4 +28,4 @@ Which lesson from 2026 would you add? 👇
 
 🔔 Follow me. 2027 starts tomorrow, and so do the alerts.
 
-#cybersecurity #infosec #blueteam
+#Cybersecurity #InfoSec #ZeroDay #BlueTeam

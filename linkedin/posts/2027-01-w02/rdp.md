@@ -52,4 +52,4 @@ When did you last check who logs into your servers? 👇
 
 🔔 Follow me for free scripts that help you hunt attackers.
 
-#cybersecurity #PowerShell #WindowsSecurity
+#Cybersecurity #PowerShell #ThreatHunting #Windows #RDP

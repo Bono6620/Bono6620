@@ -34,4 +34,4 @@ MITRE مسمّياه T1621، ومجموعات كبيرة استخدمته فعل
 
 🔔 تابعني عشان تفهم الهجمات وتعرف تحمي نفسك منها.
 
-#cybersecurity #MFA #infosec
+#Cybersecurity #MFA #Phishing #IdentitySecurity

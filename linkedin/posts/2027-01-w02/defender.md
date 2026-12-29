@@ -52,4 +52,4 @@ When did you last review yours? 👇
 
 🔔 Follow me for free scripts that help you hunt attackers.
 
-#cybersecurity #PowerShell #ThreatHunting
+#Cybersecurity #PowerShell #ThreatHunting #MicrosoftDefender #Windows

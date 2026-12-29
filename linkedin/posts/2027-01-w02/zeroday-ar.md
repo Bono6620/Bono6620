@@ -33,4 +33,4 @@ FIRST COMMENT:
 
 🔔 تابعني عشان توصلك الثغرات المهمة أول بأول، بشرح بسيط.
 
-#cybersecurity #ZeroDay #infosec
+#Cybersecurity #ZeroDay #VulnerabilityManagement #CISA

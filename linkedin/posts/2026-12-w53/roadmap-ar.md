@@ -41,4 +41,4 @@ Cisco Networking Academy و Microsoft Learn فيهم مسارات مجانية �
 
 🔔 تابعني عشان توصلك نصايح وسكربتات الـ Blue Team.
 
-#cybersecurity #BlueTeam #career
+#Cybersecurity #BlueTeam #SOC #CyberSecurityCareers

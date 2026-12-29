@@ -5,8 +5,8 @@ out,kind,tag,h,foot,d=sys.argv[1:7]; layout=sys.argv[7] if len(sys.argv)>7 else 
 R=random.Random(hash(out)%1000)
 FD=os.path.abspath('fonts')
 ff=''.join(f"@font-face{{font-family:Cairo;font-weight:{w};src:url('file://{FD}/cairo-{s}-{w}-normal.woff2')}}" for w in (700,900) for s in ('arabic','latin'))
-PAL={'windows':('#0a63c9','#7cc4ff'),'breach':('#ff3b4f','#ff8a96'),'phone':('#ff9f1a','#ffd08a'),'ransom':('#e50914','#ff6b6b'),'firewall':('#ff6a00','#ffb27a'),'linux':('#8b5cf6','#c4b5fd')}
-A,A2=PAL[kind]
+PAL={'windows':('#0a63c9','#7cc4ff'),'breach':('#ff3b4f','#ff8a96'),'phone':('#ff9f1a','#ffd08a'),'ransom':('#e50914','#ff6b6b'),'firewall':('#ff6a00','#ffb27a'),'linux':('#8b5cf6','#c4b5fd'),'ps':('#2f7fe0','#9cc9ff'),'py':('#f2c94c','#4b8bbe'),'mfa':('#e0245e','#ff9ab8'),'settings':('#22c55e','#86efac'),'kev':('#ef4444','#fca5a5'),'roadmap':('#14b8a6','#99f6e4'),'webconfig':('#a855f7','#e9d5ff')}
+A,A2=PAL.get(kind,PAL.get(kind.split('_')[0],('#ef4444','#fca5a5')))
 def bokeh(n,cols):
   return ''.join(f'<div style="position:absolute;left:{R.randint(-80,1080)}px;top:{R.randint(-80,1350)}px;width:{(s:=R.randint(40,180))}px;height:{s}px;border-radius:50%;background:{R.choice(cols)};opacity:{R.uniform(.08,.35):.2f};filter:blur({R.randint(4,22)}px)"></div>' for _ in range(n))
 def lines(n,cols,w=(25,95)):
@@ -61,6 +61,76 @@ S['linux']=f'''<div style="position:absolute;inset:0;background:#300a24"></div>
 <span style="color:#8ae234">root@prod-db-02</span>:<span style="color:#729fcf">~</span># stat -c %y /usr/lib/.cache/.kworker<br><span style="color:#fce94f">2025-12-27 03:14:07 (running 367 days)</span><br>
 <span style="color:#8ae234">root@prod-db-02</span>:<span style="color:#729fcf">~</span># ss -tnp | grep kworker<br>ESTAB 0 0 10.0.2.15:51544 45.••.••.9:443 users:(("<span style="color:#ff6b6b">.kworker</span>",pid=811))<br>
 <span style="color:#8ae234">root@prod-db-02</span>:<span style="color:#729fcf">~</span># <span style="background:#e6e6e6">&nbsp;</span></div>'''
+
+PSW=lambda title,body:f"""<div style="position:absolute;inset:0;background:#012456"></div><div style="position:absolute;left:0;right:0;top:0;height:40px;background:#1f1f1f;display:flex;align-items:center;padding:0 16px;font:15px Inter;color:#ddd;gap:10px"><span style="color:#5aa9ff">❯_</span> {title}<span style="margin-left:auto;letter-spacing:14px">— ☐ ✕</span></div><div style="position:absolute;left:0;right:0;top:40px;bottom:0;padding:18px 22px;font:19px 'JetBrains Mono';color:#eee;line-height:1.55;white-space:pre">{body}</div>"""
+Y='<span style="color:#ffff66">';Rd='<span style="color:#ff6b6b">';G='<span style="color:#7CFC9A">';Gy='<span style="color:#9fb0c8">';E='</span>'
+S['ps_admins']=PSW('Administrator: Windows PowerShell',f"""PS C:\\&gt; {Y}Get-WinEvent{E} -FilterHashtable @{{
+>>   LogName='Security'; Id=4720,4732 }} -MaxEvents 6
+{Gy}TimeCreated          Id   Message{E}
+29/12 03:12:41     4720  A user account was created
+                         Account: {Rd}svc_update${E}
+29/12 03:12:58     4732  Member added to Administrators
+                         Member: {Rd}svc_update${E}
+28/12 11:04:10     4732  Member added to Administrators
+                         Member: CORP\\it.helpdesk
+PS C:\\&gt; {Y}Get-LocalGroupMember{E} Administrators
+{Gy}Name                    PrincipalSource{E}
+WS-114\\Administrator    Local
+CORP\\Domain Admins      ActiveDirectory
+WS-114\\{Rd}svc_update${E}       {Rd}Local  ← who made this?{E}""")
+S['ps_defender']=PSW('Administrator: Windows PowerShell',f"""PS C:\\&gt; {Y}Get-MpPreference{E} | Select Exclusion*
+
+{Gy}ExclusionPath      :{E} {{C:\\Program Files\\Backup,
+                      {Rd}C:\\Users\\Public\\Libraries{E},
+                      {Rd}C:\\ProgramData\\svc{E}}}
+{Gy}ExclusionExtension :{E} {{{Rd}.dll{E}, .log}}
+{Gy}ExclusionProcess   :{E} {{{Rd}rundll32.exe{E}}}
+
+PS C:\\&gt; {Y}Get-WinEvent{E} Microsoft-Windows-Windows Defender/
+>> Operational | ? Id -eq 5007 | select -First 2
+{Gy}TimeCreated         Id    Message{E}
+29/12 02:41:07    5007  Exclusions\\Paths\\{Rd}C:\\ProgramData\\svc{E}
+29/12 02:41:09    5007  Exclusions\\Processes\\{Rd}rundll32.exe{E}""")
+S['ps_rdp']=PSW('Administrator: Windows PowerShell',f"""PS C:\\&gt; .\\{Y}rdp_logons.ps1{E} -Days 7
+{Gy}Time               User              SourceIP        Type{E}
+28/12 22:14:03   CORP\\admin       10.0.1.20       10
+28/12 23:58:41   CORP\\{Rd}backup_svc{E}  {Rd}185.••.••.77{E}     10
+29/12 00:02:12   CORP\\{Rd}backup_svc{E}  {Rd}185.••.••.77{E}     10
+29/12 03:31:55   CORP\\{Rd}administrator{E} {Rd}45.••.••.190{E}    10
+
+{Gy}Failed RDP logons (4625) last 24h:{E} {Rd}2,814{E}
+{Gy}Top source:{E} {Rd}45.••.••.190  (1,902 attempts){E}
+{Y}[!] Successful logon after brute force: administrator{E}""")
+S['py_webshell']=f"""<div style="position:absolute;inset:0;background:#1e1e1e"></div><div style="position:absolute;left:0;right:0;top:0;height:40px;background:#2d2d2d;display:flex;align-items:center;padding:0 16px;gap:8px">{''.join(f'<span style="width:14px;height:14px;border-radius:50%;background:{c}"></span>' for c in ['#ff5f57','#febc2e','#28c840'])}<span style="margin-left:14px;font:15px Inter;color:#bbb">root@web-01: ~</span></div>
+<div style="position:absolute;left:0;right:0;top:40px;bottom:0;padding:18px 22px;font:19px 'JetBrains Mono';color:#ddd;line-height:1.6;white-space:pre">{G}root@web-01{E}:~# python3 {Y}webshell_hunt.py{E} /var/www --days 7
+{Gy}[*] scanning 18,442 files ...{E}
+{Rd}[HIGH]{E} /var/www/html/wp-content/uploads/{Rd}cache.php{E}
+       eval(base64_decode($_POST['x']))   modified 2d ago
+{Rd}[HIGH]{E} /var/www/html/images/{Rd}thumb.phtml{E}
+       system($_REQUEST['c'])             modified 3d ago
+{Y}[MED]{E}  /var/www/html/admin/upload.php
+       move_uploaded_file(...) no ext check
+{Gy}[*] 2 likely webshells · 1 suspicious · 7 days{E}
+{G}root@web-01{E}:~# <span style="background:#ddd">&nbsp;</span></div>"""
+S['mfa']=f"""<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 20%,#3b0d24,#0b0710 70%)"></div>
+<div style="position:absolute;left:0;right:0;top:70px;text-align:center;color:#fff;font:600 30px Inter">Tuesday, December 29</div>
+<div style="position:absolute;left:0;right:0;top:105px;text-align:center;color:#fff;font:700 150px 'Inter Display'">2:07</div>
+{''.join(f'<div style="position:absolute;left:{40+i*6}px;right:{40-i*6}px;top:{330+i*120}px;background:#ffffffe6;border-radius:26px;padding:18px 22px;font:18px Inter;color:#111;box-shadow:0 10px 30px #0006;opacity:{1-i*0.12:.2f}"><div style="display:flex;justify-content:space-between;font-weight:700;font-size:15px;color:#555"><span>AUTHENTICATOR</span><span>{["now","now","1m ago","1m ago","2m ago"][i]}</span></div><div style="font-weight:800;margin-top:4px">Approve sign-in?</div><div style="color:#333">corp\\\\you · {["Moscow, RU","Moscow, RU","Unknown","Moscow, RU","Unknown"][i]}</div></div>' for i in range(5))}"""
+S['settings']=f"""<div style="position:absolute;inset:0;background:#f2f2f7"></div>
+<div style="position:absolute;left:30px;right:30px;top:60px;font:800 44px Inter;color:#000">Security</div>
+{''.join(f'<div style="position:absolute;left:24px;right:24px;top:{150+i*112}px;background:#fff;border-radius:18px;padding:22px 24px;display:flex;align-items:center;gap:18px;font:600 22px Inter;color:#111"><div style="width:42px;height:42px;border-radius:10px;background:{c}"></div><div style="flex:1">{t}<div style="font:400 16px Inter;color:#8e8e93;margin-top:3px">{sub}</div></div><div style="width:70px;height:42px;border-radius:21px;background:#34c759;position:relative"><div style="position:absolute;right:4px;top:4px;width:34px;height:34px;border-radius:50%;background:#fff"></div></div></div>' for i,(t,sub,c) in enumerate([("Stolen Device Protection","Face ID required away from home","#007aff"),("Automatic Updates","Security Responses","#8e8e93"),("Lockdown Mode","For high-risk users","#5856d6"),("SIM PIN","Stops SIM swap on stolen phone","#34c759"),("USB Accessories","Locked when screen is off","#ff9500"),("Advanced Data Protection","End-to-end iCloud","#ff2d55")]))}"""
+S['kev']=f"""<div style="position:absolute;inset:0;background:#0f172a"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:64px;background:#111c34;border-bottom:1px solid #1e2a44;display:flex;align-items:center;padding:0 26px;font:800 22px Inter;color:#e2e8f0">Patch Queue<span style="margin-left:auto;font:600 15px Inter;color:#94a3b8">sorted by: <span style="color:#fca5a5">exploited first</span></span></div>
+<div style="position:absolute;left:24px;right:24px;top:86px;font:16px Inter;color:#cbd5e1">
+<div style="display:grid;grid-template-columns:1.5fr 80px 130px 150px;padding:12px 16px;color:#94a3b8;font-weight:700"><span>Vulnerability</span><span>CVSS</span><span>Exploited</span><span>Priority</span></div>
+{''.join(f'<div style="display:grid;grid-template-columns:1.5fr 80px 130px 150px;padding:13px 16px;margin-bottom:8px;background:#111c34;border-radius:10px;border-left:4px solid {pc}"><span style="font-family:JetBrains Mono;font-size:15px">{n}</span><span style="font-weight:800;color:{cc}">{cv}</span><span style="font-weight:700;color:{ec}">{ex}</span><span style="font-weight:800;color:{pc}">{p}</span></div>' for n,cv,cc,ex,ec,p,pc in [("VPN auth bypass","7.5","#fbbf24","● KEV","#f87171","PATCH NOW","#ef4444"),("Firewall mgmt RCE","8.1","#fb923c","● KEV","#f87171","PATCH NOW","#ef4444"),("Mail gateway RCE","9.0","#f87171","● in the wild","#f87171","PATCH NOW","#ef4444"),("Lab server RCE","9.8","#f87171","no","#64748b","next cycle","#64748b"),("Print driver LPE","7.8","#fbbf24","no","#64748b","next cycle","#64748b"),("Old intranet XSS","6.1","#facc15","no","#64748b","backlog","#475569")])}</div>"""
+S['roadmap']=f"""<div style="position:absolute;inset:0;background:#ffffff"></div>
+<div style="position:absolute;left:40px;right:40px;top:40px;font:800 36px Inter;color:#111">🛡️ Blue Team — free roadmap</div>
+<div style="position:absolute;left:40px;top:96px;font:500 18px Inter;color:#6b7280">0 EGP · 6 months · 1 hour a day</div>
+{''.join(f'<div style="position:absolute;left:40px;right:40px;top:{150+i*82}px;display:flex;align-items:center;gap:18px;padding:16px 20px;border:1px solid #e5e7eb;border-radius:14px;font:600 21px Inter;color:#111;background:{"#f0fdfa" if d else "#fff"}"><div style="width:30px;height:30px;border-radius:8px;border:2px solid {"#14b8a6" if d else "#d1d5db"};background:{"#14b8a6" if d else "#fff"};color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px">{"✓" if d else ""}</div><span style="flex:1">{t}</span><span style="font:600 15px Inter;color:#6b7280">{w}</span></div>' for i,(t,w,d) in enumerate([("Networking basics (Net Academy)","month 1",1),("Windows + Linux admin","month 1",1),("SC-900 on Microsoft Learn","month 2",1),("SOC Level 1 on TryHackMe","month 3",0),("SIEM: write your first detections","month 4",0),("MITRE ATT&amp;CK + log analysis","month 5",0),("Home lab + write-ups on LinkedIn","month 6",0)]))}"""
+S['webconfig']=f"""<div style="position:absolute;inset:0;background:#1e1e1e"></div><div style="position:absolute;left:0;right:0;top:0;height:42px;background:#252526;display:flex;align-items:flex-end;padding-left:12px;gap:2px;font:15px Inter"><div style="background:#1e1e1e;color:#fff;padding:10px 18px">web.config</div><div style="color:#888;padding:10px 18px">Global.asax</div></div>
+<div style="position:absolute;left:0;right:0;top:42px;bottom:0;padding:18px 0;font:18px 'JetBrains Mono';line-height:1.7;white-space:pre;color:#d4d4d4">{''.join(f'<div style="padding-left:16px;{"background:#5a1d1d" if hl else ""}"><span style="color:#858585;display:inline-block;width:44px">{i+1}</span>{l}</div>' for i,(l,hl) in enumerate([('<span style="color:#808080">&lt;?xml version="1.0"?&gt;</span>',0),('<span style="color:#569cd6">&lt;configuration&gt;</span>',0),('  <span style="color:#569cd6">&lt;system.web&gt;</span>',0),('    <span style="color:#569cd6">&lt;compilation</span> <span style="color:#9cdcfe">debug</span>=<span style="color:#ce9178">"false"</span>/&gt;',0),('    <span style="color:#569cd6">&lt;machineKey</span>',1),('      <span style="color:#9cdcfe">validationKey</span>=<span style="color:#ce9178">"7A1F9C04E2B8••••••••••••3D"</span>',1),('      <span style="color:#9cdcfe">decryptionKey</span>=<span style="color:#ce9178">"B04E91CC7F••••••••••••A2"</span>',1),('      <span style="color:#9cdcfe">validation</span>=<span style="color:#ce9178">"HMACSHA256"</span> /&gt;',1),('    <span style="color:#6a9955">&lt;!-- copied from a GitHub sample in 2019 --&gt;</span>',0),('  <span style="color:#569cd6">&lt;/system.web&gt;</span>',0),('<span style="color:#569cd6">&lt;/configuration&gt;</span>',0)]))}</div>"""
+
 screen=S[kind]
 side='right' if d=='rtl' else 'left'
 hf="Cairo" if d=='rtl' else "'Inter Display'"
@@ -74,7 +144,7 @@ elif layout=='side':
 else: # top
   dev_css='left:80px;top:470px;width:920px;height:760px;transform:perspective(1800px) rotateX(-5deg) rotateY(7deg)'
   head_css='left:0;right:0;top:0;height:470px;padding:130px 64px 0;background:linear-gradient(#000 70%,transparent)'
-if kind=='phone':
+if kind in ('phone','mfa','settings'):
   dev_css=('left:300px;top:110px;width:480px;height:980px;border-radius:70px;transform:perspective(1800px) rotateY(-12deg) rotateZ(-4deg)' if layout!='side' else f'{"left" if d=="rtl" else "right"}:20px;top:180px;width:470px;height:960px;border-radius:70px;transform:perspective(1800px) rotateY({"16" if d=="rtl" else "-16"}deg)')
 frame='border:14px solid #0b0b0b;border-radius:70px' if kind=='phone' else 'border:16px solid #0b0b0b;border-bottom-width:30px;border-radius:18px'
 html=f'''<html><head><style>{ff}body{{margin:0;width:1080px;height:1350px;overflow:hidden;position:relative;background:#050608}}</style></head><body>

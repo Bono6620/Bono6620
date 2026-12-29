@@ -42,3 +42,4 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-29 14:55Z | ZERO-DAY ByteDance UI-TARS CVE-2026-81735 | EN | published | 6b33c9c507beb8a09ce48708 |
 | 2026-12-29 14:55Z | breach #4 Phoenix Contact | AR | published | 6b33c9db987451516b3f9e3c |
 | 2026-12-29 15:51Z | breach #5 Google Gemini 4 code theft | AR | published | 6b33d6f93f7380409b85371d |
+| 2026-12-29 16:50Z | breach #6 State of Wyoming | AR | published | 6b33e4e6bcd699dbe16d9907 |

@@ -38,3 +38,4 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Thu Jan 14 09:00 | PowerShell RDP logons audit | 6b2f44d87ca5f005f6ed3f12 |
 
 Any of these can be pushed back when breaking news takes a 09:00 slot.
+| 2026-12-29 11:19Z | breach roundup #3 (W3C, CCC, U Arizona, DVMB) | AR | published | 6b33971ea5404d6b8531c7b1 |

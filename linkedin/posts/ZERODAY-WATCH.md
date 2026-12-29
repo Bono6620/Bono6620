@@ -10,6 +10,7 @@ Then move the row to "Fixed".
 |---|---|---|---|
 | Windows SMB 3.1.1 CVE-2026-126983 (unpatched, not exploited; AES-GMAC nonce reuse) | 6b30fc318e6c5367a56a81b0 (Dec 27) | Windows update pending (Win 23H2+, Server 2022/2025); Samba fixed 4.25.3/4.24.10/4.23.14 | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126983 , BleepingComputer |
 | Cacti 1.2.0–1.2.31 auth bypass GHSA-qpc4-4j9q-wc9g (unpatched, not exploited, public PoC; nginx without PHP file check) | 6b329b4f4de5013829e7f7fd (Dec 28) | No fixed release yet; suggested patch in advisory | https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g , https://github.com/Cacti/cacti/releases |
+| ByteDance UI-TARS MCP servers CVE-2026-81735 (CVSS 10, exploited per VulnCheck KEV; npm packages mcp-http-server 1.2.4, @agent-infra/mcp-server-commands/filesystem 1.2.29 unpatched; repo archived) | (pending publish, uitars.md) | npm release with fix (unlikely, repo archived) | https://www.npmjs.com/package/@agent-infra/mcp-server-commands , https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution |
 
 ## Fixed at the time we posted (no follow-up needed)
 - Trellix HX (patch Dec 7), ServiceNow CVE-2026-138442, Quantum CatDV 10.8.1, Movable Type, Anacron 2.3-53.1, iOS 27.3.1

@@ -90,7 +90,7 @@ These break LinkedIn rules and get accounts restricted.
 - Generator: linkedin/posts/scenes/scene3.py (pure HTML, no external image tools; user said "انا عاوزك انتا و مش hugging face").
   cd linkedin/posts/scenes && python3 scene3.py <out>.html <kind> "<TAG>" "<headline>" "<footer>" rtl|ltr <bottom|side|top>
   then node ../../render.js <out>.html <out>.png  (copy the png next to the post .md)
-- kind = windows | breach | phone | ransom | firewall | linux. Pick the closest; if none fits, add a new realistic screen to S{} in scene3.py (real-looking UI: terminal, console, dialog, lock screen...), never a flat icon.
+- kind = windows | breach | phone | ransom | firewall | linux | ps_admins | ps_defender | ps_rdp | py_webshell | mfa | settings | kev | roadmap | webconfig (examples in scenes/sched/). Pick the closest; if none fits, add a new realistic screen to S{} in scene3.py (real-looking UI: terminal, console, dialog, lock screen...), never a flat icon.
 - Rotate layouts (bottom/side/top) so consecutive posts never look the same.
 - Language of the image = language of the post. Arabic: rtl, headline in Cairo, footer "تابعني ← <span dir=ltr>linkedin.com/in/mohamed-abo-elnour</span>". English: ltr, footer "Follow → linkedin.com/in/mohamed-abo-elnour".
 - TAG = TYPE · VENDOR (e.g. "ZERO-DAY · WINDOWS", "BREACH · CITRIX", "FIXED · PAPERCUT"). Headline max 2 short lines. Masked data only (•••), no real vendor logos.

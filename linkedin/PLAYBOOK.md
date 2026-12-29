@@ -86,8 +86,17 @@ These break LinkedIn rules and get accounts restricted.
 
 - UPDATE (user, Dec 29): breach posts are published IMMEDIATELY when new confirmed breaches appear (the hourly watch checks for them), not held for 17:38. The 17:38 run is a catch-up for anything still uncovered.
 
-## IMAGE STYLE (proposed Dec 29, pending user approval)
-- Hacker-movie scene generated per story type (Windows, cloud, mobile, firewall, ransomware...), no AI-written text, no vendor logos.
-- Overlay rendered by linkedin/posts/samples/ov2.py: red tag (TYPE · VENDOR), big headline in the post's language (Arabic rtl / English ltr).
-- Footer: Arabic "تابعني ← linkedin.com/in/mohamed-abo-elnour", English "Follow → linkedin.com/in/mohamed-abo-elnour".
-- Profile URL goes in the image only, never as a link in the post body.
+## IMAGE STYLE (APPROVED by user Dec 29: "اه كده تمام عجبني") — use for EVERY post from now on
+- Generator: linkedin/posts/scenes/scene3.py (pure HTML, no external image tools; user said "انا عاوزك انتا و مش hugging face").
+  cd linkedin/posts/scenes && python3 scene3.py <out>.html <kind> "<TAG>" "<headline>" "<footer>" rtl|ltr <bottom|side|top>
+  then node ../../render.js <out>.html <out>.png  (copy the png next to the post .md)
+- kind = windows | breach | phone | ransom | firewall | linux. Pick the closest; if none fits, add a new realistic screen to S{} in scene3.py (real-looking UI: terminal, console, dialog, lock screen...), never a flat icon.
+- Rotate layouts (bottom/side/top) so consecutive posts never look the same.
+- Language of the image = language of the post. Arabic: rtl, headline in Cairo, footer "تابعني ← <span dir=ltr>linkedin.com/in/mohamed-abo-elnour</span>". English: ltr, footer "Follow → linkedin.com/in/mohamed-abo-elnour".
+- TAG = TYPE · VENDOR (e.g. "ZERO-DAY · WINDOWS", "BREACH · CITRIX", "FIXED · PAPERCUT"). Headline max 2 short lines. Masked data only (•••), no real vendor logos.
+- Always view a thumbnail before uploading; fix wraps/overlaps.
+- Breach roundups: use kind=breach with the TAG "BREACHES · <DATE>".
+
+## HASHTAGS (user asked Dec 29 to tune them for reach)
+- 3–5 per post at the end: 1 broad (#Cybersecurity) + 1 type (#ZeroDay / #DataBreach / #Ransomware / #VulnerabilityManagement / #PowerShell) + 1–2 product/platform (#Windows #Microsoft #Linux #iOS #Android #Citrix #CloudSecurity ...).
+- Also write the searchable keywords (product name, CVE, "zero-day", "data breach") in the post text itself.

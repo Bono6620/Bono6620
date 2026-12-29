@@ -21,6 +21,7 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 | Mon Dec 28 23:09 | HaloPSA Halo2Shell zero-day (exploited on self-hosted, patch out), English (zero-day, immediate) | 6b32cff3c4a738b853d12eea |
 | Tue Dec 29 06:56 | mailcow SOGo zero-day (exploited, fix in 2026-12b), Arabic (zero-day, immediate) | 6b333d6fb8a0b22d72ac807f |
 | Tue Dec 29 06:56 | PaperCut fix follow-up (26.0.8 / 25.0.15, 7 CVEs), English (fix follow-up) | 6b333d85103320df014979d6 |
+| Tue Dec 29 07:00 | Breach roundup #2 (Citrix, Japan My Number, ScyllaDB, Ansible Galaxy, Lantern, Nexi), Arabic (published immediately per user) | 6b333e6fb2c4fb1fc6456ad0 |
 | Mon Dec 28 09:00 | Python SSH brute force detector | 6b2550bdb10100b4af2ed30e |
 | Tue Dec 29 09:00 | December edge-device roundup | 6b28d836b617715f19d33bbc |
 | Wed Dec 30 09:00 | PowerShell new admins 4720/4732 | 6b28de495e39832a6493b8ee |

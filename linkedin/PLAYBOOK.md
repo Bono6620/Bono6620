@@ -83,3 +83,5 @@ These break LinkedIn rules and get accounts restricted.
 - Mostly Arabic (the user asked in Arabic); end with the follow CTA; max 3 hashtags; card() image (tag BREACHES, rows = company → impact).
 - If no confirmed breaches that day, skip the post (don't pad).
 - This is separate from the 09:00 evergreen slot and from zero-days (zero-days still go out immediately, alone).
+
+- UPDATE (user, Dec 29): breach posts are published IMMEDIATELY when new confirmed breaches appear (the hourly watch checks for them), not held for 17:38. The 17:38 run is a catch-up for anything still uncovered.

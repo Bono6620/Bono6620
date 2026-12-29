@@ -85,3 +85,9 @@ These break LinkedIn rules and get accounts restricted.
 - This is separate from the 09:00 evergreen slot and from zero-days (zero-days still go out immediately, alone).
 
 - UPDATE (user, Dec 29): breach posts are published IMMEDIATELY when new confirmed breaches appear (the hourly watch checks for them), not held for 17:38. The 17:38 run is a catch-up for anything still uncovered.
+
+## IMAGE STYLE (proposed Dec 29, pending user approval)
+- Hacker-movie scene generated per story type (Windows, cloud, mobile, firewall, ransomware...), no AI-written text, no vendor logos.
+- Overlay rendered by linkedin/posts/samples/ov2.py: red tag (TYPE · VENDOR), big headline in the post's language (Arabic rtl / English ltr).
+- Footer: Arabic "تابعني ← linkedin.com/in/mohamed-abo-elnour", English "Follow → linkedin.com/in/mohamed-abo-elnour".
+- Profile URL goes in the image only, never as a link in the post body.

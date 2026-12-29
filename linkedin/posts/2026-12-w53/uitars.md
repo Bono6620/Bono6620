@@ -1,4 +1,4 @@
-# 2026-12-29 · image uitars.png · ZERO-DAY ByteDance UI-TARS CVE-2026-81735 (READY, publish pending approval)
+# 2026-12-29 · image uitars.png · ZERO-DAY ByteDance UI-TARS CVE-2026-81735 PUBLISHED 14:55Z post 6b33c9c507beb8a09ce48708
 idempotency_key: zeroday-uitars-2026-12-29
 
 If you installed an MCP server from ByteDance's UI-TARS on any machine, check it today. Attackers are exploiting a CVSS 10.0 flaw, and the npm packages still ship the vulnerable code.

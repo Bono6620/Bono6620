@@ -39,3 +39,5 @@ User decision Dec 24: reach fell from 50-175 to 5-34 impressions per post while 
 
 Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-29 11:19Z | breach roundup #3 (W3C, CCC, U Arizona, DVMB) | AR | published | 6b33971ea5404d6b8531c7b1 |
+| 2026-12-29 14:55Z | ZERO-DAY ByteDance UI-TARS CVE-2026-81735 | EN | published | 6b33c9c507beb8a09ce48708 |
+| 2026-12-29 14:55Z | breach #4 Phoenix Contact | AR | published | 6b33c9db987451516b3f9e3c |

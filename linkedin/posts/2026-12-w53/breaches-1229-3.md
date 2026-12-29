@@ -1,4 +1,4 @@
-# 2026-12-29 · image breaches-1229-3.png · breach #4 Phoenix Contact (READY, publish pending approval)
+# 2026-12-29 · image breaches-1229-3.png · breach #4 Phoenix Contact PUBLISHED 14:55Z post 6b33c9db987451516b3f9e3c
 idempotency_key: breach-2026-12-29-3
 
 شركة ألمانية عملاقة في الأتمتة الصناعية اتخترقت، والهاكرز كانوا بيجهّزوا لـ ransomware 🚨

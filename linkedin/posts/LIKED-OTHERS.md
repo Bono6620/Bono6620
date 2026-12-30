@@ -11,3 +11,7 @@
 | 2026-12-30 | urn:li:activity:7539483017686409216 | rahul-thanth / Cisco ASA |
 | 2026-12-30 | urn:li:activity:7537078760748175360 | divyansh-mehta15 / NemesIIS |
 | 2026-12-30 | urn:li:activity:7536751529232375808 | nesrine-cherrabi / NemesIIS |
+| 2026-12-30 | urn:li:activity:7539464720982970368 | krehlik / Linux kTLS LPE |
+| 2026-12-30 | urn:li:activity:7539289121207238657 | muradislamzada / bug bounty LFI |
+| 2026-12-30 | urn:li:activity:7536488416688123905 | hasan-adib-ara / NFS2ROOT |
+| 2026-12-30 | urn:li:activity:7536132717315301376 | alessiodallapiazza / IIS2Bleed research |

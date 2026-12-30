@@ -46,3 +46,4 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-29 19:22Z | ZERO-DAY KEV Nu Html Checker CVE-2026-161211 | EN | published | 6b3408616f99321ca42bf01e |
 | 2026-12-29 19:22Z | ZERO-DAY KEV GLPI GenericObject CVE-2026-52728 + GLPI CVE-2020-15175 | AR | published | 6b340889fe1024931081cabb |
 | 2026-12-29 19:23Z | ZERO-DAY KEV CAREL boss CVE-2026-149358 | EN | published | 6b340894fe1024931081cae9 |
+| 2026-12-30 04:33Z | breach #7 Apache Software Foundation (Syncope demo) | AR | published | 6b34898ce0aec6c5caa98c94 |

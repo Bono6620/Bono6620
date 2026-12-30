@@ -52,3 +52,4 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-30 11:53Z | breach #9 Oscar Health | AR | published | 6b34f094d188757f43082bb3 |
 | 2026-12-30 14:10Z | breach #10 Slovakia Government Office (AR) | published 6b3510c242e74f9c27d09812 |
 | 2026-12-30 16:52Z | ZERO-DAY KEV VMware vCenter CVE-2026-149566 | EN | published | 6b3536cbc8cae524ae472fe3 |
+| 2026-12-30 22:53Z | breaches-1230-5 | Breach #11 Singapore (Maybank, Endowus, Singapore Pools, AfA) + Rhode Island courts (AR) | 6b358b46adcfbd7f2d345e32 | published |

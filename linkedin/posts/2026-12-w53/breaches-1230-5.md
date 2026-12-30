@@ -1,4 +1,4 @@
-# 2026-12-30 · breaches-1230-5.png · breach #11 Singapore wave (+ Rhode Island Judiciary) · AR · PENDING (image upload blocked: media_get_media_presigned_url approval prompt unanswered, 6 tries since 18:50Z)
+# 2026-12-30 · breaches-1230-5.png · breach #11 Singapore wave (+ Rhode Island Judiciary) · AR · PUBLISHED 22:53Z · post 6b358b46adcfbd7f2d345e32 · urn:li:share:7544173727022731264
 Facts:
 - Maybank Singapore (MAS/CSA release Dec 30): weakness in authentication of its internet banking app + second weakness bypassing 2FA; S$227k unauthorized transfers, reimbursed.
 - Endowus (notice Dec 29): attacker used access key of vendor Nightfall to download files from internal document storage on Dec 24.

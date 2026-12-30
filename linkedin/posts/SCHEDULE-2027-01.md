@@ -51,3 +51,4 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-30 10:55Z | breach #8 ezTaxReturn | AR | published | 6b34e316b7c3e5a15920fbad |
 | 2026-12-30 11:53Z | breach #9 Oscar Health | AR | published | 6b34f094d188757f43082bb3 |
 | 2026-12-30 14:10Z | breach #10 Slovakia Government Office (AR) | published 6b3510c242e74f9c27d09812 |
+| 2026-12-30 16:52Z | ZERO-DAY KEV VMware vCenter CVE-2026-149566 | EN | published | 6b3536cbc8cae524ae472fe3 |

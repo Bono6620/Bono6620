@@ -15,3 +15,7 @@
 | 2026-12-30 | urn:li:activity:7539289121207238657 | muradislamzada / bug bounty LFI |
 | 2026-12-30 | urn:li:activity:7536488416688123905 | hasan-adib-ara / NFS2ROOT |
 | 2026-12-30 | urn:li:activity:7536132717315301376 | alessiodallapiazza / IIS2Bleed research |
+| 2026-12-30 | urn:li:activity:7541986450385489920 | mgreen27 / NukeRAT C2 teardown |
+| 2026-12-30 | urn:li:activity:7543292597277003776 | krehlik / Halo2Shell zero-day |
+| 2026-12-30 | urn:li:activity:7542157089780137985 | steveng / anacron backdoor CVE |
+| 2026-12-30 | urn:li:activity:7543420492054089728 | ekiledjian / CISA KEV additions |

@@ -1,4 +1,4 @@
-# 2026-12-31 · breaches-1231-1.png · breach #12 Zoho + SYNLAB France · AR · PENDING upload approval
+# 2026-12-31 · breaches-1231-1.png · breach #12 Zoho + SYNLAB France · AR · PUBLISHED 09:24Z · post 6b361f48344913847c70e058 · urn:li:share:7544332636924608512
 
 شركة سوفتوير بيستخدمها ملايين الشركات، وشبكة معامل تحاليل فيها 400 معمل، الاتنين أعلنوا إن بيانات عملائهم اتسرقت 🚨
 ملخص الاختراقات اليومي #12

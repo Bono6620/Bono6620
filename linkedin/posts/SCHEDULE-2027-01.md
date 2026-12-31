@@ -55,3 +55,4 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-30 22:53Z | breaches-1230-5 | Breach #11 Singapore (Maybank, Endowus, Singapore Pools, AfA) + Rhode Island courts (AR) | 6b358b46adcfbd7f2d345e32 | published |
 | 2026-12-31 09:24Z | breaches-1231-1 | Breach #12 Zoho + SYNLAB France (AR) | 6b361f48344913847c70e058 | published |
 | 2026-12-31 11:37Z | breaches-1231-2 | Breach #13 European banks wave (AR) | 6b363e78c4b1c97c273ec448 | published |
+| 2026-12-31 14:16Z | breaches-1231-3 | Breach #14 Spanish football federation RFEF (AR) | 6b3663a04992c1a2c61b9b25 | published |

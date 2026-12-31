@@ -1,4 +1,4 @@
-# 2026-12-31 · breaches-1231-3.png · breach #14 Royal Spanish Football Federation (RFEF) · AR · PENDING upload approval
+# 2026-12-31 · breaches-1231-3.png · breach #14 Royal Spanish Football Federation (RFEF) · AR · PUBLISHED 14:16Z · post 6b3663a04992c1a2c61b9b25 · urn:li:share:7544406034153517056
 idempotency_key: breaches-1231-3-rfef
 Facts (The Record, Dec 31): RFEF confirmed cyberattack Wednesday on Fenix (player registration/licensing platform); gradual restoration, disruptions for days; did not say if personal data accessed; reported to Spain's data protection regulator; ~1.13M athlete licenses 2025-26; first-time license needs ID/passport copy, minors need guardian authorization; winter transfer window opens Jan 1; LaLiga separate attack disclosed Dec 11 (vendor platform), no confirmed link.
 

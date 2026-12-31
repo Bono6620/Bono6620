@@ -25,3 +25,5 @@
 | 2026-12-31 | urn:li:activity:7542234889190838272 | nicolaschaillan, anacron backdoor CVE-2026-159651 | liked |
 | 2026-12-31 | urn:li:activity:7543577894875496448 | alexcarrega, UI-TARS CVE-2026-81735 | already reacted |
 | 2026-12-31 | urn:li:activity:7541948996903198720 | krehlik, PaperCut attacks | already reacted |
+| 2026-12-31 | urn:li:activity:7543673860210999296 | edsim, Ansible Galaxy breach via zero-day | liked |
+| 2026-12-31 | urn:li:activity:7542408894124552192 | joseluisfloresflores, ARTEX agents on DoD platform (hunting tips) | liked |

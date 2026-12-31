@@ -21,3 +21,7 @@
 | 2026-12-30 | urn:li:activity:7543420492054089728 | ekiledjian / CISA KEV additions |
 | 2026-12-31 | urn:li:activity:7543424218068226048 | guillermoflor / Starlink bug bounty |
 | 2026-12-31 | urn:li:activity:7543364603141988352 | aronskversky / Amazon Health AI agent bug bounty |
+| 2026-12-31 | urn:li:activity:7542637530001817600 | aladdinelston, Kibana CVE-2026-156665 / AI red teaming | liked |
+| 2026-12-31 | urn:li:activity:7542234889190838272 | nicolaschaillan, anacron backdoor CVE-2026-159651 | liked |
+| 2026-12-31 | urn:li:activity:7543577894875496448 | alexcarrega, UI-TARS CVE-2026-81735 | already reacted |
+| 2026-12-31 | urn:li:activity:7541948996903198720 | krehlik, PaperCut attacks | already reacted |

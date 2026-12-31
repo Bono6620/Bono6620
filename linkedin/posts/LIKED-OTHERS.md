@@ -19,3 +19,5 @@
 | 2026-12-30 | urn:li:activity:7543292597277003776 | krehlik / Halo2Shell zero-day |
 | 2026-12-30 | urn:li:activity:7542157089780137985 | steveng / anacron backdoor CVE |
 | 2026-12-30 | urn:li:activity:7543420492054089728 | ekiledjian / CISA KEV additions |
+| 2026-12-31 | urn:li:activity:7543424218068226048 | guillermoflor / Starlink bug bounty |
+| 2026-12-31 | urn:li:activity:7543364603141988352 | aronskversky / Amazon Health AI agent bug bounty |

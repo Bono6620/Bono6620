@@ -56,3 +56,5 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-31 09:24Z | breaches-1231-1 | Breach #12 Zoho + SYNLAB France (AR) | 6b361f48344913847c70e058 | published |
 | 2026-12-31 11:37Z | breaches-1231-2 | Breach #13 European banks wave (AR) | 6b363e78c4b1c97c273ec448 | published |
 | 2026-12-31 14:16Z | breaches-1231-3 | Breach #14 Spanish football federation RFEF (AR) | 6b3663a04992c1a2c61b9b25 | published |
+| 2026-12-31 19:21Z | breaches-1231-4 | Breach #15 Brunello Cucinelli + France (AR) | 6b36ab48e8eae7e6a658771a | published |
+| 2026-12-31 19:22Z | breaches-1231-5 | Breach #16 ZeroTier + Vail Resorts (AR) | 6b36ab78726130344e047c3f | published |

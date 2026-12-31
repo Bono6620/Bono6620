@@ -1,4 +1,4 @@
-# 2026-12-31 · breaches-1231-4.png · breach #15 Brunello Cucinelli + France (France Titres, land registry, DGFiP) · AR · PENDING
+# 2026-12-31 · breaches-1231-4.png · breach #15 Brunello Cucinelli + France (France Titres, land registry, DGFiP) · AR · PUBLISHED 19:21Z · post 6b36ab48e8eae7e6a658771a · urn:li:share:7544482976676364290
 idempotency_key: breaches-1231-4-cucinelli-france
 Facts (The Record, Dec 31): Brunello Cucinelli says hackers stole corporate data, ransom demand Dec 30, likely customer + employee personal data, investigating link to Emperador group claim on Italian luxury brands; earlier Dec 16 attack on server hosting investor-relations site, Dec 21 notice: customer names, delivery addresses, tracking numbers, order/invoice details, job applicants, IR subscribers; no cards/banking/logins. France: Interior Minister confirmed intrusion into France Titres (passports, IDs, driver's licenses), license applications suspended; DGFiP tax site offline until Jan 5; DGFiP confirmed intrusion into land registry site detected Dec 23, user data compromised (account details, parcels, buildings, owners); PM Lecornu: unprecedented AI-enabled wave.
 

@@ -60,3 +60,4 @@ Any of these can be pushed back when breaking news takes a 09:00 slot.
 | 2026-12-31 19:22Z | breaches-1231-5 | Breach #16 ZeroTier + Vail Resorts (AR) | 6b36ab78726130344e047c3f | published |
 | 2027-01-01 06:21Z | breaches-1231-6 | Breach #17 Virginia + FBI + Bittensor (AR) | 6b3745cf63083695497b244a | published |
 | 2027-01-01 07:19Z | zeroday-d0wnp0ur | ZERO-DAY d0wnp0ur iOS 27 exploit kit (AR, fixed in 27.3.1) | 6b37539573f9603935483deb | published |
+| 2027-01-01 09:48Z | breaches-0101 | Breach #18 Foxit + Zapier + Datadog (AR) | 6b377679d4787cd5c71200c0 | published |

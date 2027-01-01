@@ -27,3 +27,8 @@
 | 2026-12-31 | urn:li:activity:7541948996903198720 | krehlik, PaperCut attacks | already reacted |
 | 2026-12-31 | urn:li:activity:7543673860210999296 | edsim, Ansible Galaxy breach via zero-day | liked |
 | 2026-12-31 | urn:li:activity:7542408894124552192 | joseluisfloresflores, ARTEX agents on DoD platform (hunting tips) | liked |
+
+## 2027-01-01
+- urn:li:activity:7544520835697496064 · krehlik · imagemagick-webui JWT auth bypass
+- urn:li:activity:7544424301765128193 · troyhunt · d0wnp0ur iOS 27 exploit kit
+- urn:li:activity:7544320117858357248 · netmanageit · Vim command execution flaw

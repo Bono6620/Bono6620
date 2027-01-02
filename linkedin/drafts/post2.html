@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#060a12;font-family:'DejaVu Sans',Arial,sans-serif;color:#e6edf3;position:relative;overflow:hidden}
+.glow{position:absolute;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(0,140,255,.25),transparent 65%);bottom:-400px;left:-300px}
+.wrap{position:relative;padding:76px 72px}
+.tag{display:inline-block;background:#1f8bff;color:#fff;font-weight:800;font-size:28px;letter-spacing:4px;padding:12px 26px;border-radius:6px}
+h1{font-size:80px;line-height:1.05;font-weight:900;margin-top:34px;letter-spacing:-1px}
+h1 span{color:#3fa9ff}
+.sub{font-size:32px;color:#9fb0c0;margin-top:18px}
+.term{margin-top:36px;border-radius:14px;overflow:hidden;border:2px solid #1d2a3c;background:#0b1220}
+.bar{background:#131d2e;padding:16px 22px;display:flex;gap:12px;align-items:center;font-size:24px;color:#7d8da1;font-family:'DejaVu Sans Mono',monospace}
+.d{width:16px;height:16px;border-radius:50%}
+pre{padding:30px 30px;font-family:'DejaVu Sans Mono',monospace;font-size:23px;line-height:1.5;color:#d5e2f0;white-space:pre}
+.c{color:#5f7a94}.v{color:#7ee787}.f{color:#79c0ff}.s{color:#ffa657}
+.foot{position:absolute;bottom:64px;left:72px;right:72px;display:flex;justify-content:space-between;font-size:30px;color:#9fb0c0}
+.foot b{color:#3fa9ff}
+</style></head><body><div class="glow"></div>
+<div class="wrap">
+<span class="tag">BLUE TEAM · POWERSHELL</span>
+<h1>Hunt persistence<br><span>in 60 seconds.</span></h1>
+<div class="sub">New scheduled tasks + Run keys · read-only · steal it</div>
+<div class="term"><div class="bar"><span class="d" style="background:#ff5f57"></span><span class="d" style="background:#febc2e"></span><span class="d" style="background:#28c840"></span>&nbsp; Hunt-Persistence.ps1</div>
+<pre><span class="c"># 1) Scheduled tasks registered in the last 7 days</span>
+<span class="v">$since</span> = (<span class="f">Get-Date</span>).AddDays(-7)
+<span class="f">Get-ScheduledTask</span> | <span class="f">Where-Object</span> {
+  <span class="v">$_</span>.Date -and [datetime]<span class="v">$_</span>.Date -gt <span class="v">$since</span>
+} | <span class="f">Select-Object</span> TaskName, TaskPath, Date, Author,
+  @{n=<span class="s">'Action'</span>; e={ (<span class="v">$_</span>.Actions | <span class="f">ForEach-Object</span> {
+    <span class="s">"$($_.Execute) $($_.Arguments)"</span> }) -join <span class="s">'; '</span> }}
+
+<span class="c"># 2) Autorun entries (machine + current user)</span>
+<span class="s">'HKLM:\Software\Microsoft\Windows\CurrentVersion\Run'</span>,
+<span class="s">'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'</span> |
+<span class="f">ForEach-Object</span> {
+  <span class="v">$k</span> = <span class="f">Get-ItemProperty</span> <span class="v">$_</span> -ErrorAction SilentlyContinue
+  <span class="v">$k</span>.PSObject.Properties |
+    <span class="f">Where-Object</span> Name -notlike <span class="s">'PS*'</span> |
+    <span class="f">Select-Object</span> Name, Value
+}</pre></div></div>
+<div class="foot"><span>Mohamed Abo Elnour</span><span><b>Follow</b> for daily blue-team scripts</span></div>
+</body></html>

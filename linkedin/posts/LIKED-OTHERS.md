@@ -32,3 +32,7 @@
 - urn:li:activity:7544520835697496064 · krehlik · imagemagick-webui JWT auth bypass
 - urn:li:activity:7544424301765128193 · troyhunt · d0wnp0ur iOS 27 exploit kit
 - urn:li:activity:7544320117858357248 · netmanageit · Vim command execution flaw
+
+## 2027-01-02
+- urn:li:activity:7544696466716454912 — vshakthi: researchers tricked Amazon Health AI (bug bounty)
+- urn:li:activity:7544562666468716545 — mrdigitalexhaust: GitHub Actions flaw, checks to run
